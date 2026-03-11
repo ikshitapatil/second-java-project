@@ -1,2 +1,2 @@
 # second-java-project
-Lab 2 for University 
+This project contains solutions for Java Lab 2 – Primitive Types and Operators. The exercises focus on practicing basic Java concepts such as primitive data types, type casting, arithmetic operations, random number generation, and the modulo operator. The lab also compares calculations using double and BigDecimal to demonstrate precision differences when working with financial values. The programs were implemented and tested using Java in IntelliJ IDEA.
